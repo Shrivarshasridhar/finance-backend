@@ -165,7 +165,7 @@ This project demonstrates a well-structured backend system with proper authentic
 
 #  Submission
 
-* GitHub Repository: 
+* GitHub Repository: https://github.com/Shrivarshasridhar/finance-backend.git
 * API tested using Postman
 
 
